@@ -21,9 +21,7 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<!-- FOTO DO LAMINE YAMAL -->
-
-<img src="./images/lamine-yamal.png" width="260" alt="Lamine Yamal beijando a taça com óculos escuros"/>
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/LamineYamal_-_FCB_-_Partido_Athletic_Club_vs_FC_Barcelona.jpg/960px-LamineYamal_-_FCB_-_Partido_Athletic_Club_vs_FC_Barcelona.jpg" width="100%" alt="Lamine Yamal com uniforme do Barcelona"/>
 
 ⚽ LAMINE YAMAL
 
@@ -31,11 +29,7 @@
 </tr>
 </table>
 
-<div align="center">
-
 🧑‍💻 ABOUT ME
-
-</div>
 
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
@@ -50,9 +44,9 @@ Hello! I'm Arthur, an Information Technology student passionate about technology
 
 <br clear="right"/>
 
-<div align="center">
-
 ☕ MY WORKSPACE
+
+<div align="center">
 
 <img width="85%" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
 
@@ -163,7 +157,7 @@ IT Professional	🔥 Future goal
 💙 THANKS FOR VISITING MY PROFILE!
 "Dream big. Work hard. Keep evolving."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A56,100:00D9FF&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A56,100:00D9FF&height=130&section=footer"/>
 
 © 2026 • ARTHUR.exe • π EDITION
 
