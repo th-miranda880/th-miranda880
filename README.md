@@ -1,56 +1,59 @@
-## Learning log
+<div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=th-miranda880"><img src="https://www.gitskins.com/api/section/hero?username=th-miranda880&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366632078%3Fv%3D4" alt="th-miranda880 hero visual" /></a>
-</p>
+👋 Olá! Eu sou Arthur
+🎓 Estudante de Tecnologia da Informação (TI)
+💻 Futuro profissional da área de tecnologia
 
-**th-miranda880** · Product-minded developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00d4ff&height=180&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-## Currently learning
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Estudante+de+TI;Apaixonado+por+tecnologia;Aprendendo+programação;Construindo+meu+futuro!)
 
-> Building useful things and learning in public.
+</div>
 
-**Learning next**
+👨‍💻 Sobre mim
 
-👥 **0** followers · **0** following
+Olá! Meu nome é Arthur, sou estudante de Tecnologia da Informação (TI) e tenho grande interesse pelo universo da tecnologia.
 
-## Tools I’m practicing
+🎓 Estudante de Tecnologia da Informação.
+💻 Interessado em programação e desenvolvimento.
+🚀 Sempre buscando aprender novas tecnologias.
+🧠 Gosto de descobrir como as coisas funcionam.
+🔍 Tenho curiosidade por inovação e informática.
+🎯 Meu objetivo é construir uma carreira na área de TI.
+🛠️ Tecnologias
 
-No public language data yet — building the first project in the open.
+<div align="center">
 
-## Projects in progress
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode&theme=dark"/>
 
-<details>
-<summary><b>th-miranda880</b> · open source</summary>
+</div>
 
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
+📚 Atualmente estudando
+Tecnologia da Informação.
+Lógica de programação.
+Desenvolvimento de software.
+Novas ferramentas e tecnologias.
+📊 GitHub Stats
 
-[View repository](https://github.com/th-miranda880/th-miranda880)
-</details>
+<div align="center">
 
-## Progress so far
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-- **Current streak:** 1 days
-- **Longest streak:** 1 days
-- **Active days:** 1 days
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=th-miranda880&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366632078%3Fv%3D4" alt="th-miranda880 stats visual" />
-</p>
+</div>
 
-## Learning streak
+🎯 Meus objetivos
+Evoluir meus conhecimentos em TI.
+Aprender novas linguagens.
+Desenvolver projetos próprios.
+Criar meu portfólio.
+Me tornar um profissional qualificado em tecnologia.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=th-miranda880&theme=neon" alt="th-miranda880 contribution activity" />
-</p>
+<div align="center">
 
-## Say hello
+🚀 "O conhecimento é a ferramenta que transforma curiosidade em inovação."
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=th-miranda880&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F366632078%3Fv%3D4" alt="th-miranda880 social visual" />
-</p>
+Obrigado por visitar meu perfil!
 
-<a href="https://github.com/th-miranda880">GitHub</a>
-
-<p align="center"><sub>th-miranda880 · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=th-miranda880">GitSkins</a></sub></p>
+</div>
